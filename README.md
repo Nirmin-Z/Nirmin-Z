@@ -5,19 +5,19 @@ I'm curious about how autonomous agents behave, how complex systems work, and ho
 
 I enjoy exploring different areas of technology rather than limiting myself to just one.
 
-✳ What interests me
+**What interests me**
 
-AI & Intelligent Agents — Intelligent Automation — Trustworthy AI  
+...AI & Intelligent Agents — Intelligent Automation — Trustworthy AI  
 
-Technology & Products — connecting engineering with real-world applications
+...Technology & Products — connecting engineering with real-world applications
 
-Selected work
+**Selected work**
 
-AeroMind
++AeroMind
 
 Exploring ideas in intelligent systems and technology.
 
-TravelMind
++TravelMind
 
 An AI-powered travel planner built around specialized agents, itinerary generation, and evaluation.
 
@@ -25,7 +25,7 @@ Currently exploring
 
 AI Agents · Intelligent Automation · Trustworthy AI · 
 
-A little beyond the code
+**A little beyond the code**
 
 I like discovering new ideas, exploring different fields, and finding connections between things that don't initially seem related.
 
